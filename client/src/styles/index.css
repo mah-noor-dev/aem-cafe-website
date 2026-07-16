@@ -1,0 +1,54 @@
+:root {
+  --primary-bg: #F5F0E8;
+  --secondary-bg: #FFFAF5;
+  --primary-accent: #5B7553;
+  --secondary-accent: #4A3728;
+  --text-dark: #2C2C2C;
+  --text-light: #6B6B6B;
+  --card-bg: #FFFFFF;
+  --border-light: #E8E0D5;
+  --hover-green: #7B956F;
+  --button-green: #5B7553;
+  --success-green: #8FAF7E;
+  --error-red: #C1666B;
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--primary-bg);
+  color: var(--text-dark);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  font-family: var(--font-body);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
